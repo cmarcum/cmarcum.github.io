@@ -1,10 +1,17 @@
+---
+layout: default
+title: CV
+---
+
+<div class="wrap page-content" markdown="1">
+
 # Christopher Steven Marcum
-* Open Science Advocate | Mathematical Sociologist | Gerontologist | Science Policy Wonk*
+*Open Science Advocate | Mathematical Sociologist | Gerontologist | Science Policy Wonk*
 
 ## Contact
 *   **Website:** [www.chrismarcum.com](http://www.chrismarcum.com)
 *   **Email:** christopher.steven.marcum@gmail.com
-*   **Social:** [Mastodon](https://sciences.social/@csmarcum) | [GitHub](https://github.com/cmarcum) | [LinkedIn](https://www.linkedin.com/in/christopher-steven-marcum-15b88249/) | [ORCID](https://orcid.org/0000-0002-0899-6143)
+*   **Social:** [Mastodon](https://sciences.social/@csmarcum) &middot; [GitHub](https://github.com/cmarcum) &middot; [LinkedIn](https://www.linkedin.com/in/christopher-steven-marcum-15b88249/) &middot; [ORCID](https://orcid.org/0000-0002-0899-6143)
 
 ## Experience
 ### Independent Consulting
@@ -97,3 +104,5 @@
 *   *[Exponential-Family Random Graph Models for Multi-Layer Networks](https://pubmed.ncbi.nlm.nih.gov/33025459/)* (2020)
 
 [^1]: Aligning with the movement to reform tenure and promotion by valuing content over prestige, I’ve decided to remove journal titles from my CV (see, [HHMI's plan](https://www.hhmi.org/about/policies)). Additionally, I've linked to more equitable sources of the record of versions, including National Library of Medicine PubMed IDs, or DOIs to [Green Open Access](https://en.wikipedia.org/wiki/Self-archiving) or preprint versions of these manuscripts whenever possible. Most of my writing is available through open licenses or through the public domain.  A more complete publication history of over 70 articles can be found on my [ORCID](https://orcid.org/0000-0002-0899-6143).
+
+</div>
