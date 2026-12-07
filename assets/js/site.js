@@ -58,7 +58,7 @@
       .then(function (res) { return res.text(); })
       .then(function (text) {
         var xml = new DOMParser().parseFromString(text, "application/xml");
-        var entries = Array.prototype.slice.call(xml.querySelectorAll("entry")).slice(0, 6);
+        var entries = Array.prototype.slice.call(xml.querySelectorAll("entry")).slice(0, 3);
         if (!entries.length) {
           blogEl.innerHTML = '<p class="loading-note">No posts yet — check back soon.</p>';
           return;
@@ -73,7 +73,7 @@
         }
 
         var latest = entries[0];
-        var rest = entries.slice(1, 5);
+        var rest = entries.slice(1, 3);
 
         var latestTitle = entryTitle(latest);
         var latestHref = entryHref(latest);
@@ -158,7 +158,7 @@
           var isRepost = !!item.reason;
           var isReply = !!(item.post && item.post.record && item.post.record.reply);
           return !isRepost && !isReply;
-        }).slice(0, 4);
+        }).slice(0, 3);
 
         if (!items.length) {
           skyEl.innerHTML = '<p class="loading-note">No recent posts.</p>';

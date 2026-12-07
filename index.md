@@ -15,7 +15,7 @@ title: Home
       </p>
       <div class="pill-row">
         <a class="btn" href="{{ site.blog_url }}">Read the Blog</a>
-        <a class="btn ghost" href="{{ '/cv' | relative_url }}">View CV</a>
+        <a class="btn ghost" href="{{ site.cv_url }}">View CV</a>
       </div>
     </div>
   </div>
